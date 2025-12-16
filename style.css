@@ -1,0 +1,127 @@
+/* Reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Poppins', sans-serif;
+    /* Dégradé Violet / Bleu Foncé / Rose */
+    background: linear-gradient(135deg, #8E2DE2 0%, #4A00E0 50%, #f12711 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    color: white;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 500px; /* Largeur idéale smartphone */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.app-title {
+    margin-top: 10px;
+    font-size: 2rem;
+    font-weight: 600;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+/* CARTE GLASSMORPHISM */
+.card {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.15); /* Transparence blanche */
+    backdrop-filter: blur(15px); /* Flou arrière plan */
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Bordure fine */
+    border-radius: 30px; /* Arrondi demandé */
+    padding: 25px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.card-header h2 {
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* ZONES DE TEXTE */
+.code-font {
+    font-family: 'Fira Code', monospace; /* Police type Hacker */
+    font-size: 0.95rem;
+}
+
+textarea {
+    width: 100%;
+    min-height: 90px;
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.25); /* Fond sombre transparent */
+    color: white;
+    outline: none;
+    resize: vertical;
+    margin-bottom: 15px;
+    transition: background 0.3s;
+}
+
+textarea:focus {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* Résultat spécifique (plus sombre) */
+.result-box {
+    background: rgba(0, 0, 0, 0.5);
+    color: #bbf; /* Texte légèrement bleuté */
+}
+
+/* BOUTONS */
+.btn-action {
+    width: 100%;
+    padding: 15px;
+    border-radius: 50px;
+    border: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    background: white;
+    color: #4A00E0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+    margin-bottom: 20px;
+}
+
+.btn-action:hover {
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: rgba(255,255,255,0.9);
+    color: #f12711; /* Texte rouge/rose pour le déchiffrement */
+}
+
+/* ZONE COPIER */
+.result-area {
+    position: relative;
+}
+
+.btn-copy {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    background: rgba(255,255,255,0.2);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: background 0.2s;
+}
+
+.btn-copy:hover {
+    background: rgba(255,255,255,0.4);
+}

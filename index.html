@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secret Code</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <h1 class="app-title">Welcome to CIA 🤫</h1>
+
+        <div class="card glass-effect">
+            <div class="card-header">
+                <h2>🔒 Chiffrer</h2>
+            </div>
+            <div class="card-body">
+                <textarea id="input-encrypt" class="code-font" placeholder="Message clair ici..."></textarea>
+                
+                <button class="btn-action" onclick="transform('encrypt')">Chiffrer le message</button>
+
+                <div class="result-area">
+                    <textarea id="result-encrypt" class="code-font result-box" readonly placeholder="Résultat crypté..."></textarea>
+                    <button class="btn-copy" onclick="copyText('result-encrypt')">Copier</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card glass-effect">
+            <div class="card-header">
+                <h2>🔓 Déchiffrer</h2>
+            </div>
+            <div class="card-body">
+                <textarea id="input-decrypt" class="code-font" placeholder="Colle le code ici..."></textarea>
+                
+                <button class="btn-action btn-secondary" onclick="transform('decrypt')">Lire le message</button>
+
+                <div class="result-area">
+                    <textarea id="result-decrypt" class="code-font result-box" readonly placeholder="Message original..."></textarea>
+                    <button class="btn-copy" onclick="copyText('result-decrypt')">Copier</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
