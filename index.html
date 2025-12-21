@@ -3,46 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Secret Code</title>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <title>DEFENSE TERMINAL - CRYPTO UNIT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+    <div class="scanlines"></div>
+    
     <div class="main-container">
-        <h1 class="app-title">Welcome to CIA 🤫</h1>
+        <header class="terminal-header">
+            <h1 class="app-title">CYBER DEFENSE - CRYPTO TERMINAL <span class="blink">_</span></h1>
+            <p class="status-bar">ACCESS: RESTRICTED | UNIT: SO-RAIN | NODE: DS413</p>
+        </header>
 
-        <div class="card glass-effect">
+        <div class="card terminal-border">
             <div class="card-header">
-                <h2>🔒 Chiffrer</h2>
+                <h2>:: ENCRYPT_DATA ::</h2>
             </div>
             <div class="card-body">
-                <textarea id="input-encrypt" class="code-font" placeholder="Message clair ici..."></textarea>
+                <textarea id="input-encrypt" class="code-font" placeholder="Entrez le message clair..."></textarea>
                 
-                <button class="btn-action" onclick="transform('encrypt')">Chiffrer le message</button>
+                <button class="btn-action" onclick="transform('encrypt')">EXECUTE_ENCRYPTION</button>
 
                 <div class="result-area">
-                    <textarea id="result-encrypt" class="code-font result-box" readonly placeholder="Résultat crypté..."></textarea>
-                    <button class="btn-copy" onclick="copyText('result-encrypt')">Copier</button>
+                    <textarea id="result-encrypt" class="code-font result-box" readonly placeholder="DATA_ENCRYPTED_NULL..."></textarea>
+                    <button class="btn-copy" onclick="copyText('result-encrypt')">COPY_HASH</button>
                 </div>
             </div>
         </div>
 
-        <div class="card glass-effect">
+        <div class="card terminal-border">
             <div class="card-header">
-                <h2>🔓 Déchiffrer</h2>
+                <h2>:: DECRYPT_DATA ::</h2>
             </div>
             <div class="card-body">
-                <textarea id="input-decrypt" class="code-font" placeholder="Colle le code ici..."></textarea>
+                <textarea id="input-decrypt" class="code-font" placeholder="Entrez le code chiffré..."></textarea>
                 
-                <button class="btn-action btn-secondary" onclick="transform('decrypt')">Lire le message</button>
+                <button class="btn-action btn-secondary" onclick="transform('decrypt')">EXECUTE_DECRYPTION</button>
 
                 <div class="result-area">
-                    <textarea id="result-decrypt" class="code-font result-box" readonly placeholder="Message original..."></textarea>
-                    <button class="btn-copy" onclick="copyText('result-decrypt')">Copier</button>
+                    <textarea id="result-decrypt" class="code-font result-box" readonly placeholder="DATA_DECRYPTED_NULL..."></textarea>
+                    <button class="btn-copy" onclick="copyText('result-decrypt')">COPY_TEXT</button>
                 </div>
             </div>
         </div>
+
+        <footer class="terminal-footer">
+            <p>ENCRYPTION_KEY: ACTIVE | ALGORITHM: DYNAMIC_SHIFT_V1</p>
+        </footer>
     </div>
 
     <script src="script.js"></script>
